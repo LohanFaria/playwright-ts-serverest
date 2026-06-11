@@ -1,0 +1,25 @@
+{
+  "name": "playwright-ts-serverest",
+  "version": "1.0.0",
+  "description": "Framework E2E completo para ServeRest usando Playwright + TypeScript + POM",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui/",
+    "test:api": "playwright test tests/api/",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "@types/node": "^25.9.3",
+    "allure-playwright": "^3.0.6",
+    "typescript": "^5.5.4"
+  },
+  "dependencies": {
+    "allure-commandline": "^2.30.0"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+.claude/
+dist/
+playwright-report/
+allure-results/
+allure-report/
+test-results/
+.env
+.env.local
+*.log
